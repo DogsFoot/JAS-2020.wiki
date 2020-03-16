@@ -26,7 +26,7 @@ inner(); // 10
 ### 클로저의 활용
 클로저가 가장 유용하게 사용되는 상황은 현재 상태를 기억하고 변경된 최신 상태를 유지하는 것이다. 아래 예제를 살펴보자.
 
-[CodePen Closure Ex1](https://codepen.io/commool/pen/eYNreWM){:target="_blank"}
+<a href="https://codepen.io/commool/pen/eYNreWM" target="_blank">CodePen Closure Ex1</a>
 ```html
 <!DOCTYPE html>
 <html>
